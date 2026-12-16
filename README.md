@@ -79,7 +79,7 @@
 ### 文档
 - `docs\元数据解密_原神7.2_进展_20261216.md`：metadata 解密公式、表偏移、产物清单（含第 8 节属性/参数/方法补全）
 - `docs\元数据与主程序加固分析_20261216.md`：主程序/DLL 加固、驱动、补丁链路分析
-- `docs\元神7.1.0私服链路分析.md`：原神 7.1.0 私服链路背景分析
+
 
 ### 核心脚本
 - `scripts\decode_genshin72.py`：统一解码器（`dec_str` / `type_rec` / `method_rec` / `field_rec` / `event_rec` / `prop_rec` / `param_rec`）
